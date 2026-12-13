@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">PhotonLeitz</string>
+
+    <!-- Permissões -->
+    <string name="perm_title">Acesso ao Hardware de Câmera</string>
+    <string name="perm_description">O PhotonLeitz precisa de acesso direto à câmera (Camera2 RAW) e ao microfone para gravação DirectLog/RAW Video com áudio sincronizado.</string>
+    <string name="perm_grant_button">Conceder Permissões</string>
+    <string name="perm_camera_denied">Permissão de câmera necessária para abrir o visor RAW.</string>
+
+    <!-- Modos de captura -->
+    <string name="mode_raw_photo">FOTO RAW</string>
+    <string name="mode_raw_video">RAW VIDEO</string>
+    <string name="mode_direct_log">DIRECTLOG</string>
+    <string name="mode_log_video">LOG VIDEO</string>
+    <string name="mode_timelapse">TIMELAPSE</string>
+
+    <!-- Funções do Anel Físico -->
+    <string name="ring_mode_focus">FOCO</string>
+    <string name="ring_mode_zoom">ZOOM / ISZ</string>
+    <string name="ring_mode_iso">ISO</string>
+    <string name="ring_mode_shutter">OBTURADOR</string>
+    <string name="ring_mode_ev">EV</string>
+
+    <!-- Controles & HUD -->
+    <string name="hud_root_active">ROOT ATIVO</string>
+    <string name="hud_root_fallback">MODO SEM ROOT</string>
+    <string name="hud_ring_connected">ANEL LEITZ</string>
+    <string name="hud_ring_virtual">ANEL TÁTIL</string>
+    <string name="hud_auto">AUTO</string>
+    <string name="hud_manual">MANUAL</string>
+    <string name="hud_dcg_lofic">DCG+LOFIC</string>
+    <string name="hud_isz">ISZ</string>
+    <string name="hud_recording">GRAVANDO</string>
+
+    <!-- Gavetas e Configurações -->
+    <string name="sheet_profiles_title">Perfis de Sensor &amp; Lentes (17 Ultra)</string>
+    <string name="sheet_render_title">Estilo de Cor, LUT &amp; Redução de Ruído</string>
+    <string name="sheet_codec_title">Codecs, Bit-Depth &amp; Pipeline RAW</string>
+    <string name="sheet_root_title">Controle Root, HAL &amp; Anel Físico Leitzphone</string>
+    <string name="sheet_gallery_title">Capturas Recentes &amp; Inspeção</string>
+    <string name="sheet_timelapse_title">Configuração de Timelapse</string>
+
+    <!-- Acessibilidade -->
+    <string name="cd_shutter_photo">Disparar foto RAW DNG</string>
+    <string name="cd_record_start">Iniciar gravação</string>
+    <string name="cd_record_stop">Parar gravação</string>
+    <string name="cd_gallery">Abrir galeria de capturas</string>
+    <string name="cd_settings_render">Configurações de cor, LUT e tonemapping</string>
+    <string name="cd_settings_codec">Configurações de codec e bit-depth</string>
+    <string name="cd_settings_root">Central Root, Vendor Tags e Anel Físico</string>
+    <string name="cd_settings_profiles">Perfis de lentes DCG e ISZ</string>
+    <string name="cd_toggle_histogram">Alternar histograma RGB</string>
+    <string name="cd_toggle_peaking">Alternar Focus Peaking</string>
+    <string name="cd_toggle_zebras">Alternar Zebras de exposição</string>
+    <string name="cd_toggle_grid">Alternar grade 3x3</string>
+    <string name="cd_toggle_level">Alternar nível de horizonte</string>
+    <string name="cd_toggle_debug">Alternar telemetria de depuração</string>
+    <string name="cd_close_sheet">Fechar painel</string>
+    <string name="cd_import_lut">Importar LUT 3D .cube</string>
+</resources>

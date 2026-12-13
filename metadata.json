@@ -1,0 +1,6 @@
+{
+  "name": "PhotonLeitz",
+  "description": "Câmera profissional RAW, DCG+LOFIC, RAW Video 10-16bit, DirectLog 10-12bit e controle do anel óptico via root para Leitzphone / Xiaomi 17 Ultra Leica Edition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

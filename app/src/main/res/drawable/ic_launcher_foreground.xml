@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer machined lens barrel ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,23 A31,31 0 1,0 54,85 A31,31 0 1,0 54,23 Z"
+        android:strokeWidth="3.5"
+        android:strokeColor="#FFE8EAEE" />
+    <!-- Precision optical glass inner ring -->
+    <path
+        android:fillColor="#FF111317"
+        android:pathData="M54,31 A23,23 0 1,0 54,77 A23,23 0 1,0 54,31 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FF5A606B" />
+    <!-- Six stylized aperture blades -->
+    <path
+        android:fillColor="#FFD8DCE3"
+        android:pathData="M54,33 L64,46 L52,46 Z" />
+    <path
+        android:fillColor="#FFB7BDC7"
+        android:pathData="M71.5,43.5 L65,58 L59,48 Z" />
+    <path
+        android:fillColor="#FFD8DCE3"
+        android:pathData="M71.5,64.5 L55,66 L61,56 Z" />
+    <path
+        android:fillColor="#FFB7BDC7"
+        android:pathData="M54,75 L44,62 L56,62 Z" />
+    <path
+        android:fillColor="#FFD8DCE3"
+        android:pathData="M36.5,64.5 L43,50 L49,60 Z" />
+    <path
+        android:fillColor="#FFB7BDC7"
+        android:pathData="M36.5,43.5 L53,42 L47,52 Z" />
+    <!-- Iconic Leica Crimson Red Dot Accent -->
+    <path
+        android:fillColor="#FFE20613"
+        android:pathData="M74,29 A5.5,5.5 0 1,0 74,40 A5.5,5.5 0 1,0 74,29 Z" />
+</vector>

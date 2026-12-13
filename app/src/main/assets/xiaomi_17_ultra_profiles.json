@@ -1,0 +1,2425 @@
+{
+  "source_archive": "xiaomi-17_ultra_all_lens_profiles.zip",
+  "files": {
+    "noise_reduction.json": [
+      {
+        "chromaNoiseReduction": 0.25,
+        "isPredefined": false,
+        "key": "64110515683823",
+        "lumaNoiseReduction": 0.0,
+        "presetName": "cr",
+        "temporalNoiseReduction": 15,
+        "version": 4
+      }
+    ],
+    "render_styles.json": [
+      {
+        "blackPoint": 1.3399999,
+        "contrast": 0.9000001,
+        "detail": 1.0,
+        "gain": 3.416666,
+        "highlightReconstruction": false,
+        "highlights": -0.6,
+        "isPredefined": false,
+        "keepVignetting": true,
+        "key": "19969057237486",
+        "lutStrength": 1.0,
+        "midtones": -0.37,
+        "presetName": "t1",
+        "saturation": 0.46000004,
+        "shadows": 0.0,
+        "sharpness": 1.0,
+        "tonemappingMode": "AGX",
+        "version": 1,
+        "whitePoint": -2.48
+      },
+      {
+        "blackPoint": 0.0,
+        "contrast": 0.0,
+        "detail": 1.0,
+        "gain": 4.0,
+        "highlightReconstruction": false,
+        "highlights": 0.0,
+        "isPredefined": false,
+        "keepVignetting": false,
+        "key": "65499121051470",
+        "lutStrength": 1.0,
+        "midtones": 0.0,
+        "presetName": "4ev",
+        "saturation": 0.0,
+        "shadows": 0.0,
+        "sharpness": 1.0,
+        "tonemappingMode": "ACES",
+        "useDcpLook": false,
+        "version": 1,
+        "whitePoint": 0.0
+      }
+    ],
+    "settings.json": {
+      "advanced": {
+        "autoRenderFromQueue": true,
+        "logCodecBufferSize": 32,
+        "logCodecThreadCount": 4,
+        "noiseReductionPreset": "_predefined_-514842514",
+        "permanentDirectPreview": false,
+        "renderStylePreset": "_predefined_882678312",
+        "showRecordingDebugOverlay": true,
+        "surfaceInputRecording": false,
+        "videoCodecPreset": "_predefined_-1756589470",
+        "waitForCharger": false
+      },
+      "audio": {
+        "audioInputId": -1,
+        "audioPreset": 9
+      },
+      "camera": {
+        "searchHiddenLenses": true,
+        "showUnsupportedFrameRates": true,
+        "showViewfinderQualityToggle": true
+      },
+      "captureModeSettings": {
+        "ZSL": {
+          "bakeVignetteCorrection": false,
+          "blackPoint": 0.0,
+          "chromaNr": 0.0,
+          "colorSpace": "AUTO",
+          "contrast": 0.0,
+          "dctNoiseThreshold": 0,
+          "detail": 1.0,
+          "gain": 0.0,
+          "highlights": 0.0,
+          "keepVignetting": false,
+          "lumaNr": 0.0,
+          "lutStrength": 1.0,
+          "midtones": 0.0,
+          "noiseReductionPresetName": "No Noise Reduction",
+          "renderQuality": "STANDARD",
+          "saturation": 0.0,
+          "shadows": 0.0,
+          "sharpness": 1.0,
+          "temporalFrames": 8,
+          "tonemappingMode": "OFF",
+          "transferFunc10bit": "HLG",
+          "transferFunc8bit": "BT_709",
+          "useChromaDenoising": false,
+          "useDcpLook": false,
+          "useHighlightReconstruction": true,
+          "useSpatialDenoising": false,
+          "useTemporalDenoising": false,
+          "whitePoint": 0.0
+        },
+        "LOG_VIDEO": {
+          "bakeVignetteCorrection": false,
+          "blackPoint": 0.0,
+          "chromaNr": 0.0,
+          "colorSpace": "APPLE_LOG2",
+          "contrast": 0.0,
+          "dctNoiseThreshold": 1,
+          "detail": 1.0,
+          "gain": 0.0,
+          "highlights": 0.0,
+          "keepVignetting": false,
+          "lumaNr": 0.0,
+          "lutStrength": 1.0,
+          "midtones": 0.0,
+          "noiseReductionPresetName": "No Noise Reduction",
+          "renderQuality": "HIGH",
+          "saturation": 0.0,
+          "shadows": 0.0,
+          "sharpness": 1.0,
+          "temporalFrames": 8,
+          "tonemappingMode": "OFF",
+          "transferFunc10bit": "APPLE_LOG",
+          "transferFunc8bit": "APPLE_LOG",
+          "useChromaDenoising": false,
+          "useDcpLook": false,
+          "useHighlightReconstruction": false,
+          "useSpatialDenoising": false,
+          "useTemporalDenoising": false,
+          "whitePoint": 0.0
+        },
+        "RAW_VIDEO": {
+          "bakeVignetteCorrection": false,
+          "blackPoint": 0.0,
+          "chromaNr": 0.0,
+          "colorSpace": "AUTO",
+          "contrast": 0.0,
+          "dctNoiseThreshold": 0,
+          "detail": 1.0,
+          "gain": 0.0,
+          "highlights": 0.0,
+          "keepVignetting": false,
+          "lumaNr": 0.0,
+          "lutStrength": 1.0,
+          "midtones": 0.0,
+          "noiseReductionPresetName": "No Noise Reduction",
+          "renderQuality": "STANDARD",
+          "saturation": 0.0,
+          "shadows": 0.0,
+          "sharpness": 1.0,
+          "temporalFrames": 8,
+          "tonemappingMode": "OFF",
+          "transferFunc10bit": "HLG",
+          "transferFunc8bit": "BT_709",
+          "useChromaDenoising": false,
+          "useDcpLook": false,
+          "useHighlightReconstruction": true,
+          "useSpatialDenoising": false,
+          "useTemporalDenoising": false,
+          "whitePoint": 0.0
+        },
+        "TIMELAPSE": {
+          "bakeVignetteCorrection": false,
+          "blackPoint": 0.0,
+          "chromaNr": 0.0,
+          "colorSpace": "AUTO",
+          "contrast": 0.0,
+          "dctNoiseThreshold": 0,
+          "detail": 1.0,
+          "gain": 0.0,
+          "highlights": 0.0,
+          "keepVignetting": false,
+          "lumaNr": 0.0,
+          "lutStrength": 1.0,
+          "midtones": 0.0,
+          "noiseReductionPresetName": "No Noise Reduction",
+          "renderQuality": "STANDARD",
+          "saturation": 0.0,
+          "shadows": 0.0,
+          "sharpness": 1.0,
+          "temporalFrames": 8,
+          "tonemappingMode": "ACES",
+          "transferFunc10bit": "BT_709",
+          "transferFunc8bit": "BT_709",
+          "useChromaDenoising": false,
+          "useDcpLook": false,
+          "useHighlightReconstruction": false,
+          "useSpatialDenoising": false,
+          "useTemporalDenoising": false,
+          "whitePoint": 0.0
+        }
+      },
+      "codec": {
+        "apvQuality": 3,
+        "cineformQuality": "FILM_SCAN_1",
+        "frameRateMode": 1,
+        "logCodec": "APV_HARDWARE",
+        "logCodecBitrateMbps": 180,
+        "logCodecKeyFrameInterval": 30,
+        "logHardwareCodecBitrateModes": {
+          "H264": 2,
+          "HEVC": 1,
+          "HEVC_8BIT": 1,
+          "APV_HARDWARE_420": 1,
+          "APV_HARDWARE": 1
+        },
+        "logHardwareCodecComplexities": {},
+        "logHardwareCodecProfiles": {
+          "H264": 524288,
+          "HEVC": 8192,
+          "HEVC_8BIT": 1,
+          "APV_HARDWARE_420": 8192
+        },
+        "proresProfile": 3,
+        "useFullRange": true
+      },
+      "general": {
+        "aspectRatioGuide": "OFF",
+        "audioMeter": true,
+        "autoExposureClipping": true,
+        "autoFocusPeaking": true,
+        "extendedHistogram": false,
+        "forceEnglish": true,
+        "freeSpaceIndicator": true,
+        "gridMode": "GRID_3_3",
+        "hapticFeedback": true,
+        "histogram": true,
+        "levelMeter": true,
+        "lockExposureOnRecord": true,
+        "lockFocusOnRecord": false,
+        "lockWbOnRecord": true,
+        "saveGPS": true,
+        "screenBrightness": "AUTO",
+        "stopRecordingLowBattery": true,
+        "stopRecordingLowStorage": true,
+        "writeGyroData": true
+      },
+      "photo": {
+        "bakeVignetteCorrection": false,
+        "dngNoiseReduction": false,
+        "jpegQuality": 95,
+        "photoModeUltraHdr": false,
+        "saveBurstAsVideo": false,
+        "saveDng": true,
+        "saveJpeg": false
+      },
+      "recording": {
+        "customRecordingResolutions": [],
+        "renderToExactResolution": true,
+        "sceneName": "",
+        "selectedStorageLocationIndex": 0,
+        "storageLocations": [
+          {
+            "displayName": "Documents/DCIM",
+            "type": "DOCUMENTS"
+          },
+          {
+            "displayName": "Internal Storage",
+            "type": "INTERNAL"
+          }
+        ]
+      },
+      "resolution": {
+        "logHardwareCodecHeight": 3072,
+        "logHardwareCodecWidth": 4096,
+        "photoOutputHeight": 3072,
+        "photoOutputWidth": 4096,
+        "rawVideoBinFactor": 1.0,
+        "rawVideoOutputHeight": 3072,
+        "rawVideoOutputWidth": 4080
+      },
+      "settingsSchemaVersion": 0,
+      "timelapse": {
+        "timelapseEndApp": true,
+        "timelapseSecsPerShot": 5.0,
+        "timelapseTotalTimeMins": 10,
+        "timelapseUnlimitedCapture": false
+      }
+    },
+    "settings_manifest.json": {
+      "a": "2512BPNDAI",
+      "b": "Xiaomi"
+    },
+    "video_codecs.json": [
+      {
+        "bitDepth": "BIT_DEPTH10",
+        "bitrateMbps": 180,
+        "codecConfig": {
+          "bitrateRange": {
+            "a": 1,
+            "b": 180000000
+          },
+          "colorFormat10bit": 54,
+          "colorFormat8bit": 21,
+          "complexityRange": {
+            "a": 0,
+            "b": 100
+          },
+          "hardwareAccelerated": true,
+          "heightAlignment": 2,
+          "name": "OMX.qcom.video.encoder.hevc",
+          "preferredConfigs": [
+            {
+              "bitDepth": "BIT_DEPTH8",
+              "colorSpace": "BT_709",
+              "pixelFormat": "YUV_420",
+              "transferFunc": "BT_709"
+            },
+            {
+              "bitDepth": "BIT_DEPTH10",
+              "colorSpace": "REC2020",
+              "pixelFormat": "YUV_420",
+              "transferFunc": "PQ"
+            }
+          ],
+          "priority": 0,
+          "profileLevels": [
+            {
+              "level": 33554432,
+              "profile": 1
+            },
+            {
+              "level": 33554432,
+              "profile": 4
+            },
+            {
+              "level": 33554432,
+              "profile": 2
+            },
+            {
+              "level": 33554432,
+              "profile": 4096
+            },
+            {
+              "level": 33554432,
+              "profile": 8192
+            }
+          ],
+          "qualityRange": {
+            "a": 0,
+            "b": 0
+          },
+          "supportedBitDepths": [
+            "BIT_DEPTH8",
+            "BIT_DEPTH10"
+          ],
+          "supportedOutputResolutions": [
+            "HD",
+            "ORIGINAL",
+            "QHD",
+            "FHD",
+            "UHD"
+          ],
+          "supportedPixelFormats": [
+            "YUV_420"
+          ],
+          "videoCodec": "H265",
+          "widthAlignment": 2
+        },
+        "colorSpace": "BT_709",
+        "customCodecSettings": {
+          "codec.hardware.bitrate_mode": "2",
+          "codec.hardware.profile": "2"
+        },
+        "frameRate": "ORIGINAL",
+        "isPredefined": false,
+        "key": "5563625055272",
+        "keyFrameInterval": 30,
+        "pixelFormat": "YUV_420",
+        "presetName": "HEVC",
+        "renderToExactResolution": true,
+        "resolution": "ORIGINAL",
+        "transferFunc": "SRGB",
+        "version": 1
+      },
+      {
+        "bitDepth": "BIT_DEPTH10",
+        "bitrateMbps": 2147,
+        "codecConfig": {
+          "bitrateRange": {
+            "a": 1,
+            "b": 2147483647
+          },
+          "colorFormat10bit": 54,
+          "colorFormat8bit": -1,
+          "complexityRange": {
+            "a": 0,
+            "b": 100
+          },
+          "hardwareAccelerated": true,
+          "heightAlignment": 2,
+          "name": "OMX.qcom.video.encoder.apv",
+          "preferredConfigs": [
+            {
+              "bitDepth": "BIT_DEPTH10",
+              "colorSpace": "ACES_AC1",
+              "pixelFormat": "YUV_420",
+              "transferFunc": "ACES_CCT"
+            }
+          ],
+          "priority": 0,
+          "profileLevels": [
+            {
+              "level": 2097160,
+              "profile": 1
+            },
+            {
+              "level": 2097160,
+              "profile": 4096
+            },
+            {
+              "level": 2097160,
+              "profile": 8192
+            }
+          ],
+          "qualityRange": {
+            "a": 0,
+            "b": 0
+          },
+          "supportedBitDepths": [
+            "BIT_DEPTH10"
+          ],
+          "supportedOutputResolutions": [
+            "HD",
+            "ORIGINAL",
+            "QHD",
+            "FHD",
+            "UHD"
+          ],
+          "supportedPixelFormats": [
+            "YUV_422",
+            "YUV_420"
+          ],
+          "videoCodec": "APV_HARDWARE",
+          "widthAlignment": 2
+        },
+        "colorSpace": "BT_709",
+        "customCodecSettings": {
+          "codec.hardware.bitrate_mode": "1",
+          "codec.hardware.profile": "8192"
+        },
+        "frameRate": "ORIGINAL",
+        "isPredefined": false,
+        "key": "5662929183464",
+        "keyFrameInterval": 30,
+        "pixelFormat": "YUV_422",
+        "presetName": "APV 422",
+        "renderToExactResolution": true,
+        "resolution": "ORIGINAL",
+        "transferFunc": "SRGB",
+        "version": 1
+      },
+      {
+        "bitDepth": "BIT_DEPTH10",
+        "bitrateMbps": 180,
+        "codecConfig": {
+          "bitrateRange": {
+            "a": 10000000,
+            "b": 500000000
+          },
+          "colorFormat10bit": -1,
+          "colorFormat8bit": -1,
+          "complexityRange": {
+            "a": 0,
+            "b": 100
+          },
+          "hardwareAccelerated": false,
+          "heightAlignment": 2,
+          "name": "com.ffmpeg.prores",
+          "preferredConfigs": [
+            {
+              "bitDepth": "BIT_DEPTH10",
+              "colorSpace": "APPLE_LOG2",
+              "pixelFormat": "YUV_422",
+              "transferFunc": "APPLE_LOG"
+            }
+          ],
+          "priority": 100,
+          "profileLevels": [],
+          "qualityRange": {
+            "a": 0,
+            "b": 100
+          },
+          "supportedBitDepths": [
+            "BIT_DEPTH10"
+          ],
+          "supportedOutputResolutions": [
+            "HD",
+            "QHD",
+            "ORIGINAL",
+            "UHD",
+            "FHD"
+          ],
+          "supportedPixelFormats": [
+            "YUV_444",
+            "YUV_422"
+          ],
+          "videoCodec": "PRORES",
+          "widthAlignment": 2
+        },
+        "colorSpace": "BT_709",
+        "customCodecSettings": {
+          "codec.prores.dctNoiseThreshold": "2",
+          "codec.prores.profile": "HQ"
+        },
+        "frameRate": "ORIGINAL",
+        "isPredefined": false,
+        "key": "28755607660853",
+        "keyFrameInterval": 60,
+        "pixelFormat": "YUV_422",
+        "presetName": "ProRes",
+        "renderToExactResolution": true,
+        "resolution": "ORIGINAL",
+        "transferFunc": "SRGB",
+        "version": 1
+      },
+      {
+        "bitDepth": "BIT_DEPTH10",
+        "bitrateMbps": 180,
+        "codecConfig": {
+          "bitrateRange": {
+            "a": 1,
+            "b": 180000000
+          },
+          "colorFormat10bit": 54,
+          "colorFormat8bit": 21,
+          "complexityRange": {
+            "a": 0,
+            "b": 100
+          },
+          "hardwareAccelerated": true,
+          "heightAlignment": 2,
+          "name": "OMX.qcom.video.encoder.hevc",
+          "preferredConfigs": [
+            {
+              "bitDepth": "BIT_DEPTH8",
+              "colorSpace": "BT_709",
+              "pixelFormat": "YUV_420",
+              "transferFunc": "BT_709"
+            },
+            {
+              "bitDepth": "BIT_DEPTH10",
+              "colorSpace": "REC2020",
+              "pixelFormat": "YUV_420",
+              "transferFunc": "PQ"
+            }
+          ],
+          "priority": 0,
+          "profileLevels": [
+            {
+              "level": 33554432,
+              "profile": 1
+            },
+            {
+              "level": 33554432,
+              "profile": 4
+            },
+            {
+              "level": 33554432,
+              "profile": 2
+            },
+            {
+              "level": 33554432,
+              "profile": 4096
+            },
+            {
+              "level": 33554432,
+              "profile": 8192
+            }
+          ],
+          "qualityRange": {
+            "a": 0,
+            "b": 0
+          },
+          "supportedBitDepths": [
+            "BIT_DEPTH8",
+            "BIT_DEPTH10"
+          ],
+          "supportedOutputResolutions": [
+            "ORIGINAL",
+            "QHD",
+            "UHD",
+            "HD",
+            "FHD"
+          ],
+          "supportedPixelFormats": [
+            "YUV_420"
+          ],
+          "videoCodec": "H265",
+          "widthAlignment": 2
+        },
+        "colorSpace": "APPLE_LOG2",
+        "customCodecSettings": {
+          "codec.hardware.bitrate_mode": "1",
+          "codec.hardware.profile": "2"
+        },
+        "frameRate": "ORIGINAL",
+        "isPredefined": false,
+        "key": "27492749190551",
+        "keyFrameInterval": 30,
+        "pixelFormat": "YUV_420",
+        "presetName": "HEVC Apple Log",
+        "renderToExactResolution": true,
+        "resolution": "ORIGINAL",
+        "transferFunc": "APPLE_LOG",
+        "version": 1
+      }
+    ]
+  },
+  "lens_profiles": {
+    "back_15mm_4f75c71c": {
+      "01898b6b-c7e9-411b-ae9a-c27d1496f063_bb307ed5.json": {
+        "blackWhiteLevels": {
+          "customBlackLevel": [
+            256.0,
+            256.0,
+            256.0,
+            256.0
+          ],
+          "customWhiteLevel": 4095.0,
+          "mode": "CUSTOM"
+        },
+        "cameraGroupId": "back_15mm",
+        "cameraId": "3",
+        "createdAt": "2026-03-18T07:55:27.948498Z",
+        "isAutoGenerated": false,
+        "isDefault": false,
+        "name": "UW 14mm DSG⭐",
+        "profileId": "01898b6b-c7e9-411b-ae9a-c27d1496f063",
+        "profileSchemaVersion": 0,
+        "settings": {
+          "deviceSpecificApplied": false,
+          "flipCamera180": false,
+          "focusPeakingSensitivity": "MEDIUM",
+          "lensId": "3",
+          "rawActiveArea": {
+            "enabled": false,
+            "skipBottom": 0,
+            "skipLeft": 0,
+            "skipRight": 0,
+            "skipTop": 0
+          },
+          "rawOutput": {
+            "bits": 16,
+            "height": 3072,
+            "width": 4096
+          },
+          "squeezeX": 1.0,
+          "squeezeY": 1.0,
+          "startupSettings": {
+            "awbLock": false,
+            "disableVignetteCorrection": false,
+            "enableVendorPriorityFallback": false,
+            "evCompensation": 0,
+            "exposureTime": 8120299,
+            "focusValue": 0.05,
+            "frameRate": 30,
+            "iso": 495,
+            "ois": true,
+            "useJavaBackend": true,
+            "useUserExposureSettings": true,
+            "useUserFocusValue": false,
+            "useUserIso": true,
+            "useUserShutterSpeed": true,
+            "useUserWhiteBalance": false,
+            "vendorOpMode": 0,
+            "vendorRequestTags": [
+              {
+                "isSessionKey": false,
+                "keyName": "org.codeaurora.qcamera3.sensor_meta_data.current_mode",
+                "value": "3",
+                "valueType": "i32"
+              }
+            ],
+            "viewfinderNoiseReduction": false,
+            "viewfinderSharpness": false,
+            "viewfinderTonemapping": false,
+            "viewfinderVignetteCorrection": true,
+            "wbTemperature": 4401,
+            "wbTint": -8
+          },
+          "tweenFocusEnd": 0.0,
+          "tweenFocusStart": 0.0,
+          "tweenFocusTime": 4.0,
+          "useVendorPriorityMode": false,
+          "vendorOverrides": {
+            "enabled": true,
+            "requestTags": [
+              {
+                "isSessionKey": false,
+                "keyName": "org.codeaurora.qcamera3.sensor_meta_data.current_mode",
+                "value": "3",
+                "valueType": "i32"
+              }
+            ],
+            "sessionOpMode": 0
+          },
+          "viewfinderOutput": {
+            "bits": 8,
+            "height": 3072,
+            "width": 4096
+          }
+        },
+        "updatedAt": "2026-11-12T07:58:05.583281Z"
+      },
+      "e1c596f6-9f8b-4d33-9404-a7fae397564a_e5498610.json": {
+        "blackWhiteLevels": {
+          "customBlackLevel": [
+            64.0,
+            64.0,
+            64.0,
+            64.0
+          ],
+          "customWhiteLevel": 1023.0,
+          "mode": "DYNAMIC"
+        },
+        "cameraGroupId": "back_15mm",
+        "cameraId": "3",
+        "createdAt": "2026-03-18T07:54:11.951404Z",
+        "isAutoGenerated": false,
+        "isDefault": false,
+        "name": "UW 14mm🪨",
+        "profileId": "e1c596f6-9f8b-4d33-9404-a7fae397564a",
+        "profileSchemaVersion": 0,
+        "settings": {
+          "deviceSpecificApplied": false,
+          "flipCamera180": false,
+          "focusPeakingSensitivity": "MEDIUM",
+          "lensId": "3",
+          "rawActiveArea": {
+            "enabled": false,
+            "skipBottom": 0,
+            "skipLeft": 0,
+            "skipRight": 0,
+            "skipTop": 0
+          },
+          "rawOutput": {
+            "bits": 10,
+            "height": 3072,
+            "width": 4096
+          },
+          "squeezeX": 1.0,
+          "squeezeY": 1.0,
+          "startupSettings": {
+            "awbLock": false,
+            "disableVignetteCorrection": false,
+            "enableVendorPriorityFallback": false,
+            "evCompensation": 0,
+            "exposureTime": 20000000,
+            "focusValue": 0.05,
+            "frameRate": 30,
+            "iso": 158,
+            "ois": true,
+            "useJavaBackend": false,
+            "useUserExposureSettings": true,
+            "useUserFocusValue": false,
+            "useUserIso": true,
+            "useUserShutterSpeed": true,
+            "useUserWhiteBalance": false,
+            "vendorOpMode": 0,
+            "vendorRequestTags": [],
+            "viewfinderNoiseReduction": false,
+            "viewfinderSharpness": false,
+            "viewfinderTonemapping": false,
+            "viewfinderVignetteCorrection": true,
+            "wbTemperature": 4465,
+            "wbTint": -4
+          },
+          "tweenFocusEnd": 0.0,
+          "tweenFocusStart": 0.0,
+          "tweenFocusTime": 4.0,
+          "useVendorPriorityMode": false,
+          "vendorOverrides": {
+            "enabled": false,
+            "requestTags": [],
+            "sessionOpMode": 0
+          }
+        },
+        "updatedAt": "2026-11-12T07:58:02.244697Z"
+      }
+    },
+    "back_24mm_4f7637ba": {
+      "0c5832f8-2e86-4855-bc3b-33c6c1f2fdb1_24c963e4.json": {
+        "blackWhiteLevels": {
+          "customBlackLevel": [
+            1024.0,
+            1024.0,
+            1024.0,
+            1024.0
+          ],
+          "customWhiteLevel": 16383.0,
+          "mode": "CUSTOM"
+        },
+        "cameraGroupId": "back_24mm",
+        "cameraId": "2",
+        "createdAt": "2026-03-14T10:46:02.736705Z",
+        "isAutoGenerated": false,
+        "isDefault": false,
+        "name": "Main 23mm DCG-60⭐",
+        "profileId": "0c5832f8-2e86-4855-bc3b-33c6c1f2fdb1",
+        "profileSchemaVersion": 0,
+        "settings": {
+          "deviceSpecificApplied": false,
+          "flipCamera180": false,
+          "focusPeakingSensitivity": "MEDIUM",
+          "lensId": "2",
+          "rawActiveArea": {
+            "enabled": false,
+            "skipBottom": 0,
+            "skipLeft": 0,
+            "skipRight": 0,
+            "skipTop": 0
+          },
+          "rawOutput": {
+            "bits": 16,
+            "height": 3072,
+            "width": 4096
+          },
+          "squeezeX": 1.0,
+          "squeezeY": 1.0,
+          "startupSettings": {
+            "awbLock": false,
+            "disableVignetteCorrection": false,
+            "enableVendorPriorityFallback": false,
+            "evCompensation": 0,
+            "exposureTime": 10000000,
+            "focusValue": 2.61708,
+            "frameRate": 60,
+            "iso": 89,
+            "ois": true,
+            "useJavaBackend": true,
+            "useUserExposureSettings": false,
+            "useUserFocusValue": false,
+            "useUserIso": false,
+            "useUserShutterSpeed": false,
+            "useUserWhiteBalance": false,
+            "vendorOpMode": 0,
+            "vendorRequestTags": [
+              {
+                "isSessionKey": false,
+                "keyName": "org.codeaurora.qcamera3.sensor_meta_data.current_mode",
+                "value": "26",
+                "valueType": "i32[]"
+              }
+            ],
+            "viewfinderNoiseReduction": false,
+            "viewfinderSharpness": false,
+            "viewfinderTonemapping": false,
+            "viewfinderVignetteCorrection": true,
+            "wbTemperature": 5675,
+            "wbTint": 26
+          },
+          "tweenFocusEnd": 0.0,
+          "tweenFocusStart": 0.0,
+          "tweenFocusTime": 4.0,
+          "useVendorPriorityMode": false,
+          "vendorOverrides": {
+            "enabled": true,
+            "requestTags": [
+              {
+                "isSessionKey": false,
+                "keyName": "org.codeaurora.qcamera3.sensor_meta_data.current_mode",
+                "value": "26",
+                "valueType": "i32[]"
+              }
+            ],
+            "sessionOpMode": 0
+          }
+        },
+        "updatedAt": "2026-11-12T07:58:36.513609Z"
+      },
+      "2669ad92-260e-4ba4-a4f9-b18b9ef6aa76_72370459.json": {
+        "blackWhiteLevels": {
+          "customBlackLevel": [
+            1024.0,
+            1024.0,
+            1024.0,
+            1024.0
+          ],
+          "customWhiteLevel": 16383.0,
+          "mode": "DYNAMIC"
+        },
+        "cameraGroupId": "back_24mm",
+        "cameraId": "2",
+        "createdAt": "2026-03-14T10:45:18.933322Z",
+        "isAutoGenerated": false,
+        "isDefault": false,
+        "name": "Main 23mm🪨",
+        "profileId": "2669ad92-260e-4ba4-a4f9-b18b9ef6aa76",
+        "profileSchemaVersion": 0,
+        "settings": {
+          "deviceSpecificApplied": false,
+          "flipCamera180": false,
+          "focusPeakingSensitivity": "MEDIUM",
+          "lensId": "2",
+          "rawActiveArea": {
+            "enabled": false,
+            "skipBottom": 0,
+            "skipLeft": 0,
+            "skipRight": 0,
+            "skipTop": 0
+          },
+          "rawOutput": {
+            "bits": 10,
+            "height": 3072,
+            "width": 4096
+          },
+          "squeezeX": 1.0,
+          "squeezeY": 1.0,
+          "startupSettings": {
+            "awbLock": false,
+            "disableVignetteCorrection": false,
+            "enableVendorPriorityFallback": false,
+            "evCompensation": 0,
+            "exposureTime": 10000000,
+            "focusValue": 0.43478262,
+            "frameRate": 30,
+            "iso": 118,
+            "ois": true,
+            "useJavaBackend": false,
+            "useUserExposureSettings": false,
+            "useUserFocusValue": false,
+            "useUserIso": false,
+            "useUserShutterSpeed": false,
+            "useUserWhiteBalance": false,
+            "vendorOpMode": 0,
+            "vendorRequestTags": [],
+            "viewfinderNoiseReduction": false,
+            "viewfinderSharpness": false,
+            "viewfinderTonemapping": false,
+            "viewfinderVignetteCorrection": true,
+            "wbTemperature": 5705,
+            "wbTint": 26
+          },
+          "tweenFocusEnd": 0.0,
+          "tweenFocusStart": 0.0,
+          "tweenFocusTime": 4.0,
+          "useVendorPriorityMode": false,
+          "vendorOverrides": {
+            "enabled": false,
+            "requestTags": [],
+            "sessionOpMode": 0
+          }
+        },
+        "updatedAt": "2026-11-12T07:58:13.796623Z"
+      },
+      "93b4695c-1cac-49f0-bdf7-9f43ec16e83a_31176ef5.json": {
+        "blackWhiteLevels": {
+          "customBlackLevel": [
+            64.0,
+            64.0,
+            64.0,
+            64.0
+          ],
+          "customWhiteLevel": 1023.0,
+          "mode": "CUSTOM"
+        },
+        "cameraGroupId": "back_24mm",
+        "cameraId": "2",
+        "createdAt": "2026-04-28T12:58:11.628832Z",
+        "isAutoGenerated": false,
+        "isDefault": false,
+        "name": "Main 46mm ISZ✴️",
+        "profileId": "93b4695c-1cac-49f0-bdf7-9f43ec16e83a",
+        "profileSchemaVersion": 0,
+        "settings": {
+          "deviceSpecificApplied": false,
+          "flipCamera180": false,
+          "focusPeakingSensitivity": "MEDIUM",
+          "lensId": "2",
+          "rawActiveArea": {
+            "enabled": false,
+            "skipBottom": 0,
+            "skipLeft": 0,
+            "skipRight": 0,
+            "skipTop": 0
+          },
+          "rawOutput": {
+            "bits": 16,
+            "height": 3072,
+            "width": 4096
+          },
+          "squeezeX": 1.0,
+          "squeezeY": 1.0,
+          "startupSettings": {
+            "awbLock": false,
+            "disableVignetteCorrection": false,
+            "enableVendorPriorityFallback": false,
+            "evCompensation": 0,
+            "exposureTime": 8558688,
+            "focusValue": 0.24590164,
+            "frameRate": 30,
+            "iso": 50,
+            "ois": true,
+            "useJavaBackend": true,
+            "useUserExposureSettings": false,
+            "useUserFocusValue": false,
+            "useUserIso": false,
+            "useUserShutterSpeed": false,
+            "useUserWhiteBalance": false,
+            "vendorOpMode": 0,
+            "vendorRequestTags": [
+              {
+                "isSessionKey": false,
+                "keyName": "org.codeaurora.qcamera3.sensor_meta_data.current_mode",
+                "value": "10",
+                "valueType": "i32[]"
+              }
+            ],
+            "viewfinderNoiseReduction": false,
+            "viewfinderSharpness": false,
+            "viewfinderTonemapping": false,
+            "viewfinderVignetteCorrection": true,
+            "wbTemperature": 5751,
+            "wbTint": 27
+          },
+          "tweenFocusEnd": 0.0,
+          "tweenFocusStart": 0.0,
+          "tweenFocusTime": 4.0,
+          "useVendorPriorityMode": false,
+          "vendorOverrides": {
+            "enabled": true,
+            "requestTags": [
+              {
+                "isSessionKey": false,
+                "keyName": "org.codeaurora.qcamera3.sensor_meta_data.current_mode",
+                "value": "10",
+                "valueType": "i32[]"
+              }
+            ],
+            "sessionOpMode": 0
+          },
+          "viewfinderOutput": {
+            "bits": 8,
+            "height": 1200,
+            "width": 1600
+          }
+        },
+        "updatedAt": "2026-11-12T07:58:17.002725Z"
+      },
+      "d61db7ab-545a-452f-95e4-691c85c707b8_eec49c3d.json": {
+        "blackWhiteLevels": {
+          "customBlackLevel": [
+            1024.0,
+            1024.0,
+            1024.0,
+            1024.0
+          ],
+          "customWhiteLevel": 16383.0,
+          "mode": "CUSTOM"
+        },
+        "cameraGroupId": "back_24mm",
+        "cameraId": "2",
+        "createdAt": "2026-03-14T10:45:34.178266Z",
+        "isAutoGenerated": false,
+        "isDefault": false,
+        "name": "Main 23mm DCG⭐",
+        "profileId": "d61db7ab-545a-452f-95e4-691c85c707b8",
+        "profileSchemaVersion": 0,
+        "settings": {
+          "deviceSpecificApplied": false,
+          "flipCamera180": false,
+          "focusPeakingSensitivity": "MEDIUM",
+          "lensId": "2",
+          "rawActiveArea": {
+            "enabled": false,
+            "skipBottom": 0,
+            "skipLeft": 0,
+            "skipRight": 0,
+            "skipTop": 0
+          },
+          "rawOutput": {
+            "bits": 16,
+            "height": 3072,
+            "width": 4096
+          },
+          "squeezeX": 1.0,
+          "squeezeY": 1.0,
+          "startupSettings": {
+            "awbLock": false,
+            "disableVignetteCorrection": false,
+            "enableVendorPriorityFallback": false,
+            "evCompensation": 0,
+            "exposureTime": 2106194,
+            "focusValue": 0.41666666,
+            "frameRate": 30,
+            "iso": 355,
+            "ois": true,
+            "useJavaBackend": true,
+            "useUserExposureSettings": true,
+            "useUserFocusValue": false,
+            "useUserIso": true,
+            "useUserShutterSpeed": true,
+            "useUserWhiteBalance": false,
+            "vendorOpMode": 0,
+            "vendorRequestTags": [
+              {
+                "isSessionKey": false,
+                "keyName": "org.codeaurora.qcamera3.sensor_meta_data.current_mode",
+                "value": "4",
+                "valueType": "i32[]"
+              }
+            ],
+            "viewfinderNoiseReduction": false,
+            "viewfinderSharpness": false,
+            "viewfinderTonemapping": false,
+            "viewfinderVignetteCorrection": true,
+            "wbTemperature": 5579,
+            "wbTint": 27
+          },
+          "tweenFocusEnd": 0.0,
+          "tweenFocusStart": 0.0,
+          "tweenFocusTime": 4.0,
+          "useVendorPriorityMode": false,
+          "vendorOverrides": {
+            "enabled": true,
+            "requestTags": [
+              {
+                "isSessionKey": false,
+                "keyName": "org.codeaurora.qcamera3.sensor_meta_data.current_mode",
+                "value": "4",
+                "valueType": "i32[]"
+              }
+            ],
+            "sessionOpMode": 0
+          },
+          "viewfinderOutput": {
+            "bits": 8,
+            "height": 3072,
+            "width": 4096
+          }
+        },
+        "updatedAt": "2026-11-12T07:58:10.950086Z"
+      }
+    },
+    "back_78mm_4f788c99": {
+      "0ca66175-99f5-44cd-b9be-085e2fc6ad57_1a72c7bd.json": {
+        "blackWhiteLevels": {
+          "customBlackLevel": [
+            1024.0,
+            1024.0,
+            1024.0,
+            1024.0
+          ],
+          "customWhiteLevel": 16383.0,
+          "mode": "DYNAMIC"
+        },
+        "cameraGroupId": "back_78mm",
+        "cameraId": "4",
+        "createdAt": "2026-04-27T10:36:40.741398Z",
+        "isAutoGenerated": false,
+        "isDefault": false,
+        "name": "Tele 170mm ISZ✴️",
+        "profileId": "0ca66175-99f5-44cd-b9be-085e2fc6ad57",
+        "profileSchemaVersion": 0,
+        "settings": {
+          "deviceSpecificApplied": false,
+          "flipCamera180": false,
+          "focusPeakingSensitivity": "MEDIUM",
+          "lensId": "4",
+          "rawActiveArea": {
+            "enabled": false,
+            "skipBottom": 0,
+            "skipLeft": 0,
+            "skipRight": 0,
+            "skipTop": 0
+          },
+          "rawOutput": {
+            "bits": 16,
+            "height": 3072,
+            "width": 4080
+          },
+          "squeezeX": 1.0,
+          "squeezeY": 1.0,
+          "startupSettings": {
+            "awbLock": false,
+            "disableVignetteCorrection": false,
+            "enableVendorPriorityFallback": false,
+            "evCompensation": 0,
+            "exposureTime": 20000000,
+            "focusValue": 0.16129033,
+            "frameRate": 30,
+            "iso": 364,
+            "ois": true,
+            "useJavaBackend": true,
+            "useUserExposureSettings": false,
+            "useUserFocusValue": false,
+            "useUserIso": false,
+            "useUserShutterSpeed": false,
+            "useUserWhiteBalance": false,
+            "vendorOpMode": 36877,
+            "vendorRequestTags": [
+              {
+                "isSessionKey": false,
+                "keyName": "android.control.zoomRatio",
+                "value": "1.12032",
+                "valueType": "float[]"
+              },
+              {
+                "isSessionKey": false,
+                "keyName": "com.xiaomi.camera.userZoomRatio.userZoomRatio",
+                "value": "3.70000005",
+                "valueType": "float[]"
+              },
+              {
+                "isSessionKey": false,
+                "keyName": "org.codeaurora.qcamera3.sensor_meta_data.current_mode",
+                "value": "9",
+                "valueType": "i32[]"
+              }
+            ],
+            "viewfinderNoiseReduction": false,
+            "viewfinderSharpness": false,
+            "viewfinderTonemapping": false,
+            "viewfinderVignetteCorrection": true,
+            "wbTemperature": 4424,
+            "wbTint": 7
+          },
+          "tweenFocusEnd": 0.0,
+          "tweenFocusStart": 0.0,
+          "tweenFocusTime": 4.0,
+          "useVendorPriorityMode": false,
+          "vendorOverrides": {
+            "enabled": true,
+            "requestTags": [
+              {
+                "isSessionKey": false,
+                "keyName": "android.control.zoomRatio",
+                "value": "1.12032",
+                "valueType": "float[]"
+              },
+              {
+                "isSessionKey": false,
+                "keyName": "com.xiaomi.camera.userZoomRatio.userZoomRatio",
+                "value": "3.70000005",
+                "valueType": "float[]"
+              },
+              {
+                "isSessionKey": false,
+                "keyName": "org.codeaurora.qcamera3.sensor_meta_data.current_mode",
+                "value": "9",
+                "valueType": "i32[]"
+              }
+            ],
+            "sessionOpMode": 36877
+          },
+          "viewfinderOutput": {
+            "bits": 8,
+            "height": 3072,
+            "width": 4080
+          }
+        },
+        "updatedAt": "2026-11-12T07:58:31.182986Z"
+      },
+      "233c0dd7-5a11-4ec3-97f9-b73bbd9ea6a3_62cb7655.json": {
+        "blackWhiteLevels": {
+          "customBlackLevel": [
+            1024.0,
+            1024.0,
+            1024.0,
+            1024.0
+          ],
+          "customWhiteLevel": 16383.0,
+          "mode": "CUSTOM"
+        },
+        "cameraGroupId": "back_78mm",
+        "cameraId": "4",
+        "createdAt": "2026-04-28T12:53:23.799349Z",
+        "isAutoGenerated": false,
+        "isDefault": false,
+        "name": "Tele 75mm DCG-60⭐",
+        "profileId": "233c0dd7-5a11-4ec3-97f9-b73bbd9ea6a3",
+        "profileSchemaVersion": 0,
+        "settings": {
+          "deviceSpecificApplied": false,
+          "flipCamera180": false,
+          "focusPeakingSensitivity": "MEDIUM",
+          "lensId": "4",
+          "rawActiveArea": {
+            "enabled": false,
+            "skipBottom": 0,
+            "skipLeft": 0,
+            "skipRight": 0,
+            "skipTop": 0
+          },
+          "rawOutput": {
+            "bits": 16,
+            "height": 3072,
+            "width": 4080
+          },
+          "squeezeX": 1.0,
+          "squeezeY": 1.0,
+          "startupSettings": {
+            "awbLock": false,
+            "disableVignetteCorrection": false,
+            "enableVendorPriorityFallback": false,
+            "evCompensation": 0,
+            "exposureTime": 10000000,
+            "focusValue": 0.14705881,
+            "frameRate": 60,
+            "iso": 251,
+            "ois": true,
+            "useJavaBackend": true,
+            "useUserExposureSettings": false,
+            "useUserFocusValue": false,
+            "useUserIso": false,
+            "useUserShutterSpeed": false,
+            "useUserWhiteBalance": false,
+            "vendorOpMode": 0,
+            "vendorRequestTags": [
+              {
+                "isSessionKey": false,
+                "keyName": "org.codeaurora.qcamera3.sensor_meta_data.current_mode",
+                "value": "28",
+                "valueType": "i32[]"
+              }
+            ],
+            "viewfinderNoiseReduction": false,
+            "viewfinderSharpness": false,
+            "viewfinderTonemapping": false,
+            "viewfinderVignetteCorrection": true,
+            "wbTemperature": 4574,
+            "wbTint": 12
+          },
+          "tweenFocusEnd": 0.0,
+          "tweenFocusStart": 0.0,
+          "tweenFocusTime": 4.0,
+          "useVendorPriorityMode": false,
+          "vendorOverrides": {
+            "enabled": true,
+            "requestTags": [
+              {
+                "isSessionKey": false,
+                "keyName": "org.codeaurora.qcamera3.sensor_meta_data.current_mode",
+                "value": "28",
+                "valueType": "i32[]"
+              }
+            ],
+            "sessionOpMode": 0
+          }
+        },
+        "updatedAt": "2026-11-12T07:59:05.401507Z"
+      },
+      "57033547-c1c3-48d8-a2d9-c1b9431caf27_6a6fd7be.json": {
+        "blackWhiteLevels": {
+          "customBlackLevel": [
+            1024.0,
+            1024.0,
+            1024.0,
+            1024.0
+          ],
+          "customWhiteLevel": 16383.0,
+          "mode": "DYNAMIC"
+        },
+        "cameraGroupId": "back_78mm",
+        "cameraId": "4",
+        "createdAt": "2026-04-27T10:36:07.587605Z",
+        "isAutoGenerated": false,
+        "isDefault": false,
+        "name": "Tele 200mm ISZ✴️",
+        "profileId": "57033547-c1c3-48d8-a2d9-c1b9431caf27",
+        "profileSchemaVersion": 0,
+        "settings": {
+          "deviceSpecificApplied": false,
+          "flipCamera180": false,
+          "focusPeakingSensitivity": "MEDIUM",
+          "lensId": "4",
+          "rawActiveArea": {
+            "enabled": false,
+            "skipBottom": 0,
+            "skipLeft": 0,
+            "skipRight": 0,
+            "skipTop": 0
+          },
+          "rawOutput": {
+            "bits": 16,
+            "height": 3072,
+            "width": 4080
+          },
+          "squeezeX": 1.0,
+          "squeezeY": 1.0,
+          "startupSettings": {
+            "awbLock": false,
+            "disableVignetteCorrection": false,
+            "enableVendorPriorityFallback": false,
+            "evCompensation": 0,
+            "exposureTime": 20000000,
+            "focusValue": 0.1388889,
+            "frameRate": 30,
+            "iso": 501,
+            "ois": true,
+            "useJavaBackend": true,
+            "useUserExposureSettings": false,
+            "useUserFocusValue": false,
+            "useUserIso": false,
+            "useUserShutterSpeed": false,
+            "useUserWhiteBalance": false,
+            "vendorOpMode": 36877,
+            "vendorRequestTags": [
+              {
+                "isSessionKey": false,
+                "keyName": "android.control.zoomRatio",
+                "value": "1.34375",
+                "valueType": "float[]"
+              },
+              {
+                "isSessionKey": false,
+                "keyName": "com.xiaomi.camera.userZoomRatio.userZoomRatio",
+                "value": "4.30000019",
+                "valueType": "float[]"
+              },
+              {
+                "isSessionKey": false,
+                "keyName": "org.codeaurora.qcamera3.sensor_meta_data.current_mode",
+                "value": "9",
+                "valueType": "i32[]"
+              }
+            ],
+            "viewfinderNoiseReduction": false,
+            "viewfinderSharpness": false,
+            "viewfinderTonemapping": false,
+            "viewfinderVignetteCorrection": true,
+            "wbTemperature": 4424,
+            "wbTint": 7
+          },
+          "tweenFocusEnd": 0.0,
+          "tweenFocusStart": 0.0,
+          "tweenFocusTime": 4.0,
+          "useVendorPriorityMode": false,
+          "vendorOverrides": {
+            "enabled": true,
+            "requestTags": [
+              {
+                "isSessionKey": false,
+                "keyName": "android.control.zoomRatio",
+                "value": "1.34375",
+                "valueType": "float[]"
+              },
+              {
+                "isSessionKey": false,
+                "keyName": "com.xiaomi.camera.userZoomRatio.userZoomRatio",
+                "value": "4.30000019",
+                "valueType": "float[]"
+              },
+              {
+                "isSessionKey": false,
+                "keyName": "org.codeaurora.qcamera3.sensor_meta_data.current_mode",
+                "value": "9",
+                "valueType": "i32[]"
+              }
+            ],
+            "sessionOpMode": 36877
+          },
+          "viewfinderOutput": {
+            "bits": 8,
+            "height": 3072,
+            "width": 4080
+          }
+        },
+        "updatedAt": "2026-11-12T07:58:33.472167Z"
+      },
+      "6f0b31b1-e3e6-4d84-a0b9-a5d3b60bbc9b_c8d77889.json": {
+        "blackWhiteLevels": {
+          "customBlackLevel": [
+            1024.0,
+            1024.0,
+            1024.0,
+            1024.0
+          ],
+          "customWhiteLevel": 16383.0,
+          "mode": "DYNAMIC"
+        },
+        "cameraGroupId": "back_78mm",
+        "cameraId": "0/4",
+        "createdAt": "2026-04-16T11:56:41.237077Z",
+        "isAutoGenerated": false,
+        "isDefault": false,
+        "name": "Tele 85mm🪨",
+        "profileId": "6f0b31b1-e3e6-4d84-a0b9-a5d3b60bbc9b",
+        "profileSchemaVersion": 0,
+        "settings": {
+          "deviceSpecificApplied": false,
+          "flipCamera180": false,
+          "focusPeakingSensitivity": "MEDIUM",
+          "lensId": "0/4",
+          "rawActiveArea": {
+            "enabled": false,
+            "skipBottom": 0,
+            "skipLeft": 0,
+            "skipRight": 0,
+            "skipTop": 0
+          },
+          "rawOutput": {
+            "bits": 16,
+            "height": 3072,
+            "width": 4080
+          },
+          "squeezeX": 1.0,
+          "squeezeY": 1.0,
+          "startupSettings": {
+            "awbLock": false,
+            "disableVignetteCorrection": false,
+            "enableVendorPriorityFallback": false,
+            "evCompensation": 0,
+            "exposureTime": 10000000,
+            "focusValue": 0.17857143,
+            "frameRate": 30,
+            "iso": 906,
+            "ois": true,
+            "useJavaBackend": true,
+            "useUserExposureSettings": false,
+            "useUserFocusValue": false,
+            "useUserIso": false,
+            "useUserShutterSpeed": false,
+            "useUserWhiteBalance": false,
+            "vendorOpMode": 0,
+            "vendorRequestTags": [
+              {
+                "isSessionKey": false,
+                "keyName": "com.xiaomi.camera.userZoomRatio.userZoomRatio",
+                "value": "3.70000005",
+                "valueType": "float[]"
+              },
+              {
+                "isSessionKey": false,
+                "keyName": "android.control.zoomRatio",
+                "value": "1.12032",
+                "valueType": "float[]"
+              }
+            ],
+            "viewfinderNoiseReduction": false,
+            "viewfinderSharpness": false,
+            "viewfinderTonemapping": false,
+            "viewfinderVignetteCorrection": true,
+            "wbTemperature": 3870,
+            "wbTint": 1
+          },
+          "tweenFocusEnd": 0.0,
+          "tweenFocusStart": 0.0,
+          "tweenFocusTime": 4.0,
+          "useVendorPriorityMode": false,
+          "vendorOverrides": {
+            "enabled": true,
+            "requestTags": [
+              {
+                "isSessionKey": false,
+                "keyName": "com.xiaomi.camera.userZoomRatio.userZoomRatio",
+                "value": "3.70000005",
+                "valueType": "float[]"
+              },
+              {
+                "isSessionKey": false,
+                "keyName": "android.control.zoomRatio",
+                "value": "1.12032",
+                "valueType": "float[]"
+              }
+            ],
+            "sessionOpMode": 0
+          },
+          "viewfinderOutput": {
+            "bits": 8,
+            "height": 1200,
+            "width": 1600
+          }
+        },
+        "updatedAt": "2026-11-12T07:59:36.963946Z"
+      },
+      "95834705-db20-4e34-958f-5c4f0163d893_d6e7af97.json": {
+        "blackWhiteLevels": {
+          "customBlackLevel": [
+            1024.0,
+            1024.0,
+            1024.0,
+            1024.0
+          ],
+          "customWhiteLevel": 16383.0,
+          "mode": "DYNAMIC"
+        },
+        "cameraGroupId": "back_78mm",
+        "cameraId": "0/4",
+        "createdAt": "2026-04-16T11:55:19.591363Z",
+        "isAutoGenerated": false,
+        "isDefault": false,
+        "name": "Tele 100mm🪨",
+        "profileId": "95834705-db20-4e34-958f-5c4f0163d893",
+        "profileSchemaVersion": 0,
+        "settings": {
+          "deviceSpecificApplied": false,
+          "flipCamera180": false,
+          "focusPeakingSensitivity": "MEDIUM",
+          "lensId": "0/4",
+          "rawActiveArea": {
+            "enabled": false,
+            "skipBottom": 0,
+            "skipLeft": 0,
+            "skipRight": 0,
+            "skipTop": 0
+          },
+          "rawOutput": {
+            "bits": 16,
+            "height": 3072,
+            "width": 4080
+          },
+          "squeezeX": 1.0,
+          "squeezeY": 1.0,
+          "startupSettings": {
+            "awbLock": false,
+            "disableVignetteCorrection": false,
+            "enableVendorPriorityFallback": false,
+            "evCompensation": 0,
+            "exposureTime": 10000000,
+            "focusValue": 0.20245399,
+            "frameRate": 30,
+            "iso": 1299,
+            "ois": true,
+            "useJavaBackend": true,
+            "useUserExposureSettings": true,
+            "useUserFocusValue": false,
+            "useUserIso": true,
+            "useUserShutterSpeed": true,
+            "useUserWhiteBalance": false,
+            "vendorOpMode": 0,
+            "vendorRequestTags": [
+              {
+                "isSessionKey": false,
+                "keyName": "android.control.zoomRatio",
+                "value": "1.34375",
+                "valueType": "float[]"
+              },
+              {
+                "isSessionKey": false,
+                "keyName": "com.xiaomi.camera.userZoomRatio.userZoomRatio",
+                "value": "4.30000019",
+                "valueType": "float[]"
+              }
+            ],
+            "viewfinderNoiseReduction": false,
+            "viewfinderSharpness": false,
+            "viewfinderTonemapping": false,
+            "viewfinderVignetteCorrection": true,
+            "wbTemperature": 4485,
+            "wbTint": 5
+          },
+          "tweenFocusEnd": 0.0,
+          "tweenFocusStart": 0.0,
+          "tweenFocusTime": 4.0,
+          "useVendorPriorityMode": false,
+          "vendorOverrides": {
+            "enabled": true,
+            "requestTags": [
+              {
+                "isSessionKey": false,
+                "keyName": "android.control.zoomRatio",
+                "value": "1.34375",
+                "valueType": "float[]"
+              },
+              {
+                "isSessionKey": false,
+                "keyName": "com.xiaomi.camera.userZoomRatio.userZoomRatio",
+                "value": "4.30000019",
+                "valueType": "float[]"
+              }
+            ],
+            "sessionOpMode": 0
+          },
+          "viewfinderOutput": {
+            "bits": 8,
+            "height": 1200,
+            "width": 1600
+          }
+        },
+        "updatedAt": "2026-11-12T07:58:27.567307Z"
+      },
+      "a5d334cb-0b13-4b70-80ad-6538af590ea0_986adc0c.json": {
+        "blackWhiteLevels": {
+          "customBlackLevel": [
+            1024.0,
+            1024.0,
+            1024.0,
+            1024.0
+          ],
+          "customWhiteLevel": 16383.0,
+          "mode": "CUSTOM"
+        },
+        "cameraGroupId": "back_78mm",
+        "cameraId": "4",
+        "createdAt": "2026-04-15T09:17:09.014460Z",
+        "isAutoGenerated": false,
+        "isDefault": false,
+        "name": "Tele 100mm DCG⭐",
+        "profileId": "a5d334cb-0b13-4b70-80ad-6538af590ea0",
+        "profileSchemaVersion": 0,
+        "settings": {
+          "deviceSpecificApplied": false,
+          "flipCamera180": false,
+          "focusPeakingSensitivity": "MEDIUM",
+          "lensId": "4",
+          "rawActiveArea": {
+            "enabled": false,
+            "skipBottom": 0,
+            "skipLeft": 0,
+            "skipRight": 0,
+            "skipTop": 0
+          },
+          "rawOutput": {
+            "bits": 16,
+            "height": 3072,
+            "width": 4080
+          },
+          "squeezeX": 1.0,
+          "squeezeY": 1.0,
+          "startupSettings": {
+            "awbLock": false,
+            "disableVignetteCorrection": false,
+            "enableVendorPriorityFallback": false,
+            "evCompensation": 0,
+            "exposureTime": 30000000,
+            "focusValue": 0.081818186,
+            "frameRate": 30,
+            "iso": 119,
+            "ois": true,
+            "useJavaBackend": true,
+            "useUserExposureSettings": false,
+            "useUserFocusValue": false,
+            "useUserIso": false,
+            "useUserShutterSpeed": false,
+            "useUserWhiteBalance": false,
+            "vendorOpMode": 36877,
+            "vendorRequestTags": [
+              {
+                "isSessionKey": false,
+                "keyName": "android.control.zoomRatio",
+                "value": "1.34375",
+                "valueType": "float[]"
+              },
+              {
+                "isSessionKey": false,
+                "keyName": "com.xiaomi.camera.userZoomRatio.userZoomRatio",
+                "value": "4.30000019",
+                "valueType": "float[]"
+              },
+              {
+                "isSessionKey": false,
+                "keyName": "org.codeaurora.qcamera3.sensor_meta_data.current_mode",
+                "value": "6",
+                "valueType": "i32[]"
+              }
+            ],
+            "viewfinderNoiseReduction": false,
+            "viewfinderSharpness": false,
+            "viewfinderTonemapping": false,
+            "viewfinderVignetteCorrection": true,
+            "wbTemperature": 4513,
+            "wbTint": 10
+          },
+          "tweenFocusEnd": 0.0,
+          "tweenFocusStart": 0.0,
+          "tweenFocusTime": 4.0,
+          "useVendorPriorityMode": false,
+          "vendorOverrides": {
+            "enabled": true,
+            "requestTags": [
+              {
+                "isSessionKey": false,
+                "keyName": "android.control.zoomRatio",
+                "value": "1.34375",
+                "valueType": "float[]"
+              },
+              {
+                "isSessionKey": false,
+                "keyName": "com.xiaomi.camera.userZoomRatio.userZoomRatio",
+                "value": "4.30000019",
+                "valueType": "float[]"
+              },
+              {
+                "isSessionKey": false,
+                "keyName": "org.codeaurora.qcamera3.sensor_meta_data.current_mode",
+                "value": "6",
+                "valueType": "i32[]"
+              }
+            ],
+            "sessionOpMode": 36877
+          },
+          "viewfinderOutput": {
+            "bits": 8,
+            "height": 1200,
+            "width": 1600
+          }
+        },
+        "updatedAt": "2026-11-12T07:59:39.374736Z"
+      },
+      "c5c127ef-502e-45d3-8b40-6697552531a6_29894df6.json": {
+        "blackWhiteLevels": {
+          "customBlackLevel": [
+            1024.0,
+            1024.0,
+            1024.0,
+            1024.0
+          ],
+          "customWhiteLevel": 16383.0,
+          "mode": "CUSTOM"
+        },
+        "cameraGroupId": "back_78mm",
+        "cameraId": "4",
+        "createdAt": "2026-03-14T10:52:56.750644Z",
+        "isAutoGenerated": false,
+        "isDefault": false,
+        "name": "Tele 75mm DCG⭐",
+        "profileId": "c5c127ef-502e-45d3-8b40-6697552531a6",
+        "profileSchemaVersion": 0,
+        "settings": {
+          "deviceSpecificApplied": false,
+          "flipCamera180": false,
+          "focusPeakingSensitivity": "MEDIUM",
+          "lensId": "4",
+          "rawActiveArea": {
+            "enabled": false,
+            "skipBottom": 0,
+            "skipLeft": 0,
+            "skipRight": 0,
+            "skipTop": 0
+          },
+          "rawOutput": {
+            "bits": 16,
+            "height": 3072,
+            "width": 4080
+          },
+          "squeezeX": 1.0,
+          "squeezeY": 1.0,
+          "startupSettings": {
+            "awbLock": false,
+            "disableVignetteCorrection": false,
+            "enableVendorPriorityFallback": false,
+            "evCompensation": 0,
+            "exposureTime": 16666667,
+            "focusValue": 0.31756756,
+            "frameRate": 30,
+            "iso": 25,
+            "ois": true,
+            "useJavaBackend": true,
+            "useUserExposureSettings": true,
+            "useUserFocusValue": false,
+            "useUserIso": true,
+            "useUserShutterSpeed": true,
+            "useUserWhiteBalance": false,
+            "vendorOpMode": 0,
+            "vendorRequestTags": [
+              {
+                "isSessionKey": false,
+                "keyName": "org.codeaurora.qcamera3.sensor_meta_data.current_mode",
+                "value": "6",
+                "valueType": "i32[]"
+              }
+            ],
+            "viewfinderNoiseReduction": false,
+            "viewfinderSharpness": false,
+            "viewfinderTonemapping": false,
+            "viewfinderVignetteCorrection": true,
+            "wbTemperature": 4993,
+            "wbTint": 13
+          },
+          "tweenFocusEnd": 0.0,
+          "tweenFocusStart": 0.0,
+          "tweenFocusTime": 4.0,
+          "useVendorPriorityMode": false,
+          "vendorOverrides": {
+            "enabled": true,
+            "requestTags": [
+              {
+                "isSessionKey": false,
+                "keyName": "org.codeaurora.qcamera3.sensor_meta_data.current_mode",
+                "value": "6",
+                "valueType": "i32[]"
+              }
+            ],
+            "sessionOpMode": 0
+          },
+          "viewfinderOutput": {
+            "bits": 8,
+            "height": 1200,
+            "width": 1600
+          }
+        },
+        "updatedAt": "2026-11-12T07:55:52.354175Z"
+      },
+      "cfe9c9c5-4099-41d9-8b52-b08ed9f6e9d0_285ae5ee.json": {
+        "blackWhiteLevels": {
+          "customBlackLevel": [
+            64.0,
+            64.0,
+            64.0,
+            64.0
+          ],
+          "customWhiteLevel": 1023.0,
+          "mode": "DYNAMIC"
+        },
+        "cameraGroupId": "back_78mm",
+        "cameraId": "0/4",
+        "createdAt": "2026-03-14T10:52:43.066060Z",
+        "isAutoGenerated": false,
+        "isDefault": false,
+        "name": "Tele 75mm🪨",
+        "profileId": "cfe9c9c5-4099-41d9-8b52-b08ed9f6e9d0",
+        "profileSchemaVersion": 0,
+        "settings": {
+          "deviceSpecificApplied": false,
+          "flipCamera180": false,
+          "focusPeakingSensitivity": "MEDIUM",
+          "lensId": "0/4",
+          "rawActiveArea": {
+            "enabled": false,
+            "skipBottom": 0,
+            "skipLeft": 0,
+            "skipRight": 0,
+            "skipTop": 0
+          },
+          "rawOutput": {
+            "bits": 10,
+            "height": 3072,
+            "width": 4080
+          },
+          "squeezeX": 1.0,
+          "squeezeY": 1.0,
+          "startupSettings": {
+            "awbLock": false,
+            "disableVignetteCorrection": false,
+            "enableVendorPriorityFallback": false,
+            "evCompensation": 0,
+            "exposureTime": 10000000,
+            "focusValue": 2.6131043,
+            "frameRate": 30,
+            "iso": 381,
+            "ois": true,
+            "useJavaBackend": false,
+            "useUserExposureSettings": true,
+            "useUserFocusValue": false,
+            "useUserIso": true,
+            "useUserShutterSpeed": true,
+            "useUserWhiteBalance": false,
+            "vendorOpMode": 0,
+            "vendorRequestTags": [],
+            "viewfinderNoiseReduction": false,
+            "viewfinderSharpness": false,
+            "viewfinderTonemapping": false,
+            "viewfinderVignetteCorrection": true,
+            "wbTemperature": 4230,
+            "wbTint": 23
+          },
+          "tweenFocusEnd": 0.0,
+          "tweenFocusStart": 0.0,
+          "tweenFocusTime": 4.0,
+          "useVendorPriorityMode": false,
+          "vendorOverrides": {
+            "enabled": false,
+            "requestTags": [],
+            "sessionOpMode": 0
+          }
+        },
+        "updatedAt": "2026-11-12T08:00:13.462165Z"
+      },
+      "d4250d9d-bba1-43de-b5bb-fddebce6f13b_fedf9ba.json": {
+        "blackWhiteLevels": {
+          "customBlackLevel": [
+            1024.0,
+            1024.0,
+            1024.0,
+            1024.0
+          ],
+          "customWhiteLevel": 16383.0,
+          "mode": "CUSTOM"
+        },
+        "cameraGroupId": "back_78mm",
+        "cameraId": "4",
+        "createdAt": "2026-04-15T10:35:58.380130Z",
+        "isAutoGenerated": false,
+        "isDefault": false,
+        "name": "Tele 85mm DCG⭐",
+        "profileId": "d4250d9d-bba1-43de-b5bb-fddebce6f13b",
+        "profileSchemaVersion": 0,
+        "settings": {
+          "deviceSpecificApplied": false,
+          "flipCamera180": false,
+          "focusPeakingSensitivity": "MEDIUM",
+          "lensId": "4",
+          "rawActiveArea": {
+            "enabled": false,
+            "skipBottom": 0,
+            "skipLeft": 0,
+            "skipRight": 0,
+            "skipTop": 0
+          },
+          "rawOutput": {
+            "bits": 16,
+            "height": 3072,
+            "width": 4080
+          },
+          "squeezeX": 1.0,
+          "squeezeY": 1.0,
+          "startupSettings": {
+            "awbLock": false,
+            "disableVignetteCorrection": false,
+            "enableVendorPriorityFallback": false,
+            "evCompensation": 0,
+            "exposureTime": 20000000,
+            "focusValue": 0.029999997,
+            "frameRate": 30,
+            "iso": 33,
+            "ois": true,
+            "useJavaBackend": true,
+            "useUserExposureSettings": false,
+            "useUserFocusValue": false,
+            "useUserIso": false,
+            "useUserShutterSpeed": false,
+            "useUserWhiteBalance": false,
+            "vendorOpMode": 36877,
+            "vendorRequestTags": [
+              {
+                "isSessionKey": false,
+                "keyName": "android.control.zoomRatio",
+                "value": "1.12032",
+                "valueType": "float[]"
+              },
+              {
+                "isSessionKey": false,
+                "keyName": "com.xiaomi.camera.userZoomRatio.userZoomRatio",
+                "value": "3.70000005",
+                "valueType": "float[]"
+              },
+              {
+                "isSessionKey": false,
+                "keyName": "org.codeaurora.qcamera3.sensor_meta_data.current_mode",
+                "value": "6",
+                "valueType": "i32[]"
+              }
+            ],
+            "viewfinderNoiseReduction": false,
+            "viewfinderSharpness": false,
+            "viewfinderTonemapping": false,
+            "viewfinderVignetteCorrection": true,
+            "wbTemperature": 4572,
+            "wbTint": 11
+          },
+          "tweenFocusEnd": 0.0,
+          "tweenFocusStart": 0.0,
+          "tweenFocusTime": 4.0,
+          "useVendorPriorityMode": false,
+          "vendorOverrides": {
+            "enabled": true,
+            "requestTags": [
+              {
+                "isSessionKey": false,
+                "keyName": "android.control.zoomRatio",
+                "value": "1.12032",
+                "valueType": "float[]"
+              },
+              {
+                "isSessionKey": false,
+                "keyName": "com.xiaomi.camera.userZoomRatio.userZoomRatio",
+                "value": "3.70000005",
+                "valueType": "float[]"
+              },
+              {
+                "isSessionKey": false,
+                "keyName": "org.codeaurora.qcamera3.sensor_meta_data.current_mode",
+                "value": "6",
+                "valueType": "i32[]"
+              }
+            ],
+            "sessionOpMode": 36877
+          },
+          "viewfinderOutput": {
+            "bits": 8,
+            "height": 1200,
+            "width": 1600
+          }
+        },
+        "updatedAt": "2026-11-12T07:59:09.956990Z"
+      },
+      "f1ef8d69-281c-48e8-9ccb-bc9ebd4b522c_d71bf53c.json": {
+        "blackWhiteLevels": {
+          "customBlackLevel": [
+            64.0,
+            64.0,
+            64.0,
+            64.0
+          ],
+          "customWhiteLevel": 1023.0,
+          "mode": "DYNAMIC"
+        },
+        "cameraGroupId": "back_78mm",
+        "cameraId": "4",
+        "createdAt": "2026-04-27T10:35:06.250077Z",
+        "isAutoGenerated": false,
+        "isDefault": false,
+        "name": "150mm ISZ✴️",
+        "profileId": "f1ef8d69-281c-48e8-9ccb-bc9ebd4b522c",
+        "profileSchemaVersion": 0,
+        "settings": {
+          "deviceSpecificApplied": false,
+          "flipCamera180": false,
+          "focusPeakingSensitivity": "MEDIUM",
+          "lensId": "4",
+          "rawActiveArea": {
+            "enabled": false,
+            "skipBottom": 0,
+            "skipLeft": 0,
+            "skipRight": 0,
+            "skipTop": 0
+          },
+          "rawOutput": {
+            "bits": 16,
+            "height": 3072,
+            "width": 4080
+          },
+          "squeezeX": 1.0,
+          "squeezeY": 1.0,
+          "startupSettings": {
+            "awbLock": false,
+            "disableVignetteCorrection": false,
+            "enableVendorPriorityFallback": false,
+            "evCompensation": 0,
+            "exposureTime": 10000000,
+            "focusValue": 0.14705881,
+            "frameRate": 30,
+            "iso": 848,
+            "ois": true,
+            "useJavaBackend": true,
+            "useUserExposureSettings": false,
+            "useUserFocusValue": false,
+            "useUserIso": false,
+            "useUserShutterSpeed": false,
+            "useUserWhiteBalance": false,
+            "vendorOpMode": 0,
+            "vendorRequestTags": [
+              {
+                "isSessionKey": false,
+                "keyName": "org.codeaurora.qcamera3.sensor_meta_data.current_mode",
+                "value": "9",
+                "valueType": "i32[]"
+              }
+            ],
+            "viewfinderNoiseReduction": false,
+            "viewfinderSharpness": false,
+            "viewfinderTonemapping": false,
+            "viewfinderVignetteCorrection": true,
+            "wbTemperature": 4421,
+            "wbTint": 6
+          },
+          "tweenFocusEnd": 0.0,
+          "tweenFocusStart": 0.0,
+          "tweenFocusTime": 4.0,
+          "useVendorPriorityMode": false,
+          "vendorOverrides": {
+            "enabled": true,
+            "requestTags": [
+              {
+                "isSessionKey": false,
+                "keyName": "org.codeaurora.qcamera3.sensor_meta_data.current_mode",
+                "value": "9",
+                "valueType": "i32[]"
+              }
+            ],
+            "sessionOpMode": 0
+          },
+          "viewfinderOutput": {
+            "bits": 8,
+            "height": 1200,
+            "width": 1600
+          }
+        },
+        "updatedAt": "2026-11-12T07:58:21.546773Z"
+      }
+    },
+    "front_22mm_ec90d036": {
+      "188213bd-8c61-4dcf-94e3-1fde648ebe4a_50e1467a.json": {
+        "blackWhiteLevels": {
+          "customBlackLevel": [
+            1024.0,
+            1024.0,
+            1024.0,
+            1024.0
+          ],
+          "customWhiteLevel": 16383.0,
+          "mode": "STATIC"
+        },
+        "cameraGroupId": "front_22mm",
+        "cameraId": "1",
+        "createdAt": "2026-11-12T06:43:19.992963Z",
+        "isAutoGenerated": false,
+        "isDefault": false,
+        "name": "Front 26mm🪨",
+        "profileId": "188213bd-8c61-4dcf-94e3-1fde648ebe4a",
+        "profileSchemaVersion": 0,
+        "settings": {
+          "deviceSpecificApplied": false,
+          "flipCamera180": false,
+          "focusPeakingSensitivity": "MEDIUM",
+          "lensId": "1",
+          "rawActiveArea": {
+            "enabled": false,
+            "skipBottom": 0,
+            "skipLeft": 0,
+            "skipRight": 0,
+            "skipTop": 0
+          },
+          "rawOutput": {
+            "bits": 10,
+            "height": 2304,
+            "width": 4096
+          },
+          "squeezeX": 1.0,
+          "squeezeY": 1.0,
+          "startupSettings": {
+            "awbLock": false,
+            "disableVignetteCorrection": false,
+            "enableVendorPriorityFallback": true,
+            "evCompensation": 0,
+            "exposureTime": 20000000,
+            "focusValue": 2.2,
+            "frameRate": 24,
+            "iso": 76,
+            "ois": true,
+            "useJavaBackend": false,
+            "useUserExposureSettings": false,
+            "useUserFocusValue": false,
+            "useUserIso": true,
+            "useUserShutterSpeed": false,
+            "useUserWhiteBalance": false,
+            "vendorOpMode": 0,
+            "vendorRequestTags": [],
+            "viewfinderNoiseReduction": true,
+            "viewfinderSharpness": true,
+            "viewfinderTonemapping": true,
+            "viewfinderVignetteCorrection": false,
+            "wbTemperature": 3466,
+            "wbTint": -36
+          },
+          "tweenFocusEnd": 0.0,
+          "tweenFocusStart": 0.0,
+          "tweenFocusTime": 4.0,
+          "useVendorPriorityMode": true,
+          "vendorOverrides": {
+            "enabled": false,
+            "requestTags": [],
+            "sessionOpMode": 0
+          }
+        },
+        "updatedAt": "2026-11-12T07:56:12.060373Z"
+      },
+      "3c98aadb-f423-45f2-9373-a659d6c4ac88_abd078b3.json": {
+        "blackWhiteLevels": {
+          "customBlackLevel": [
+            1024.0,
+            1024.0,
+            1024.0,
+            1024.0
+          ],
+          "customWhiteLevel": 16383.0,
+          "mode": "STATIC"
+        },
+        "cameraGroupId": "front_22mm",
+        "cameraId": "1",
+        "createdAt": "2026-11-12T06:37:07.682457Z",
+        "isAutoGenerated": false,
+        "isDefault": false,
+        "name": "Front 22mm🪨",
+        "profileId": "3c98aadb-f423-45f2-9373-a659d6c4ac88",
+        "profileSchemaVersion": 0,
+        "settings": {
+          "deviceSpecificApplied": false,
+          "flipCamera180": false,
+          "focusPeakingSensitivity": "MEDIUM",
+          "lensId": "1",
+          "rawActiveArea": {
+            "enabled": false,
+            "skipBottom": 0,
+            "skipLeft": 0,
+            "skipRight": 0,
+            "skipTop": 0
+          },
+          "rawOutput": {
+            "bits": 10,
+            "height": 3072,
+            "width": 4096
+          },
+          "squeezeX": 1.0,
+          "squeezeY": 1.0,
+          "startupSettings": {
+            "awbLock": false,
+            "disableVignetteCorrection": false,
+            "enableVendorPriorityFallback": true,
+            "evCompensation": 0,
+            "exposureTime": 8333333,
+            "focusValue": 2.78481,
+            "frameRate": 24,
+            "iso": 12800,
+            "ois": true,
+            "useJavaBackend": false,
+            "useUserExposureSettings": false,
+            "useUserFocusValue": false,
+            "useUserIso": true,
+            "useUserShutterSpeed": false,
+            "useUserWhiteBalance": true,
+            "vendorOpMode": 0,
+            "vendorRequestTags": [],
+            "viewfinderNoiseReduction": true,
+            "viewfinderSharpness": true,
+            "viewfinderTonemapping": true,
+            "viewfinderVignetteCorrection": false,
+            "wbTemperature": 3486,
+            "wbTint": -60
+          },
+          "tweenFocusEnd": 0.0,
+          "tweenFocusStart": 0.0,
+          "tweenFocusTime": 4.0,
+          "useVendorPriorityMode": true,
+          "vendorOverrides": {
+            "enabled": false,
+            "requestTags": [],
+            "sessionOpMode": 0
+          }
+        },
+        "updatedAt": "2026-11-12T07:56:07.690058Z"
+      },
+      "d8d4ce72-c46b-4764-8245-f6bd1c68ff85_3947d5ed.json": {
+        "blackWhiteLevels": {
+          "customBlackLevel": [
+            1024.0,
+            1024.0,
+            1024.0,
+            1024.0
+          ],
+          "customWhiteLevel": 16383.0,
+          "mode": "CUSTOM"
+        },
+        "cameraGroupId": "front_22mm",
+        "cameraId": "1",
+        "createdAt": "2026-05-18T15:15:12.162471Z",
+        "isAutoGenerated": false,
+        "isDefault": false,
+        "name": "Front DAG 26mm⭐",
+        "profileId": "d8d4ce72-c46b-4764-8245-f6bd1c68ff85",
+        "profileSchemaVersion": 0,
+        "settings": {
+          "deviceSpecificApplied": false,
+          "flipCamera180": false,
+          "focusPeakingSensitivity": "MEDIUM",
+          "lensId": "1",
+          "rawActiveArea": {
+            "enabled": false,
+            "skipBottom": 0,
+            "skipLeft": 0,
+            "skipRight": 0,
+            "skipTop": 0
+          },
+          "rawOutput": {
+            "bits": 16,
+            "height": 2304,
+            "width": 4096
+          },
+          "squeezeX": 1.0,
+          "squeezeY": 1.0,
+          "startupSettings": {
+            "awbLock": false,
+            "disableVignetteCorrection": false,
+            "enableVendorPriorityFallback": true,
+            "evCompensation": 0,
+            "exposureTime": 41666667,
+            "focusValue": 0.5405405,
+            "frameRate": 24,
+            "iso": 80,
+            "ois": true,
+            "useJavaBackend": true,
+            "useUserExposureSettings": true,
+            "useUserFocusValue": false,
+            "useUserIso": true,
+            "useUserShutterSpeed": true,
+            "useUserWhiteBalance": false,
+            "vendorOpMode": 0,
+            "vendorRequestTags": [
+              {
+                "isSessionKey": false,
+                "keyName": "org.codeaurora.qcamera3.sensor_meta_data.current_mode",
+                "value": "3",
+                "valueType": "i32"
+              }
+            ],
+            "viewfinderNoiseReduction": true,
+            "viewfinderSharpness": true,
+            "viewfinderTonemapping": true,
+            "viewfinderVignetteCorrection": false,
+            "wbTemperature": 3540,
+            "wbTint": -49
+          },
+          "tweenFocusEnd": 0.0,
+          "tweenFocusStart": 0.0,
+          "tweenFocusTime": 4.0,
+          "useVendorPriorityMode": true,
+          "vendorOverrides": {
+            "enabled": true,
+            "requestTags": [
+              {
+                "isSessionKey": false,
+                "keyName": "org.codeaurora.qcamera3.sensor_meta_data.current_mode",
+                "value": "3",
+                "valueType": "i32"
+              }
+            ],
+            "sessionOpMode": 0
+          }
+        },
+        "updatedAt": "2026-11-12T07:56:17.567948Z"
+      }
+    }
+  }
+}
